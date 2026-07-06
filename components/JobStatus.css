@@ -1,40 +1,87 @@
-.jobStateArt {
-  width: 100%;
-  min-height: 100px;
-  border: 1px solid darkred;
-  padding: 20px;
-  margin: 20px 0px;
-
+/* Container styling */
+#light .jobStateArt {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 12px;
+  cursor: grab; /* Shows a hand indicator to users */
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.jobStateBox {
-  display: flex;
+/* Enhances the grab profile when an active card click hold action is engaged */
+.jobStateArt:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
+/* Text styling */
 .textArticle {
-  font-size: 15px;
-  font-weight: normal;
+  margin: 0;
+  font-size: 16px;
+  flex: 1;
+  display: block;
 }
 
-.jobDelete {
-  width: 30px;
-  height: 30px;
-  border-radius: 95%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-}
-
-.deletingImg {
-  width: 20px;
-  opacity: 40%;
-  transition: all 0.3s ease-in-out;
-}
-
+/* Wrapper for buttons and delete icon */
 .jobBox {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 4px;
+
+}
+
+/* Button group styling */
+.jobStateBox {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: auto;
+  width: 100%;
+}
+
+/* Delete icon wrapper */
+.jobDelete {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.jobDelete:hover {
+  transform: scale(1.1);
+}
+
+/* Icon dimensions */
+.deletingImg {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.editableTitle {
+  cursor: text;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.editableTitle:hover {
+  background-color: #f0f0f0; /* Soft visual cue highlighting edit access */
+}
+
+.inlineEditInput {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 2px 4px;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  outline: none;
+  background-color: #fff;
+}
+
+.jobStateArt.dragging {
+  opacity: 0.4;
+  border: 2px dashed #007bff;
 }

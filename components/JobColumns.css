@@ -1,12 +1,12 @@
 .headingStatus {
-  display: flex;
+  display: block;
   text-align: center;
 
 }
 
-.statusImgCs {
+.statusImgClass {
   width: 50px;
-  margin-left: 10px;
-  justify-content: left;
+  display: flex;
   border-radius: 50%;
+  margin: auto;
 }
